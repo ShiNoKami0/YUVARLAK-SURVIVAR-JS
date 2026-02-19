@@ -1,0 +1,179 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #0a0a0a;
+    font-family: 'Arial Black', sans-serif;
+    user-select: none;
+}
+
+canvas {
+    display: block;
+}
+
+/* Sol Üst UI */
+#ui {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    color: white;
+    z-index: 10;
+}
+
+#wave-text {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+#health-wrapper {
+    width: 350px;
+    height: 35px;
+    background: #222;
+    border: 3px solid #fff;
+    border-radius: 5px;
+    position: relative;
+}
+
+#health-bar {
+    width: 100%;
+    height: 100%;
+    background: #27ae60;
+    text-align: center;
+    line-height: 35px;
+    font-size: 20px;
+    font-weight: bold;
+    transition: width 0.2s;
+}
+
+#level-text {
+    font-size: 25px;
+    margin-top: 10px;
+    color: #f1c40f;
+}
+
+/* Sağ Üst Sayaç */
+#timer-container {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    color: #e74c3c;
+    font-size: 45px;
+    z-index: 10;
+}
+
+/* Upgrade Menüsü */
+#upgrade-menu {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 30px;
+    z-index: 20;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.card {
+    width: 180px;
+    padding: 30px;
+    background: #2c3e50;
+    border: 4px solid #fff;
+    border-radius: 20px;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background: #34495e;
+    transform: scale(1.1);
+}
+
+.icon {
+    font-size: 50px;
+}
+
+/* Başlangıç Ekranı */
+#start-screen {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.start-content {
+    text-align: center;
+    color: white;
+}
+
+.start-content h1 {
+    font-size: 60px;
+    color: #f1c40f;
+    margin-bottom: 20px;
+}
+
+.space-key {
+    background: white;
+    color: black;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-size: 24px;
+}
+
+/* --- GAME OVER --- */
+#game-over {
+    position: absolute;
+    width: 400px;
+    /* dikdörtgen genişliği */
+    height: 250px;
+    /* dikdörtgen yüksekliği */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.9);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 4px solid #e74c3c;
+    border-radius: 20px;
+    z-index: 200;
+    text-align: center;
+    box-shadow: 0 0 20px #e74c3c;
+}
+
+#game-over h1 {
+    font-size: 50px;
+    color: #e74c3c;
+    margin: 0;
+}
+
+#game-over p {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+#restart-btn {
+    margin-top: 20px;
+    padding: 10px 25px;
+    font-size: 18px;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#restart-btn:hover {
+    background: #c0392b;
+}

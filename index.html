@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuvarlak Survivor - Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="start-screen">
+        <div class="start-content">
+            <h1>YUVARLAK SURVIVOR</h1>
+            <p>BAŞLAMAK İÇİN <span class="space-key">SPACE</span> TUŞUNA BAS</p>
+        </div>
+    </div>
+
+    <div id="ui">
+        <div id="wave-text">WAVE 1</div>
+        <div id="health-wrapper">
+            <div id="health-bar">100%</div>
+        </div>
+        <div id="level-text">LEVEL 1</div>
+    </div>
+
+    <div id="timer-container">SÜRE: <span id="timer-val">10</span>s</div>
+
+    <div id="upgrade-menu" class="hidden">
+        <div class="card" onclick="applyUpgrade('health')">
+            <span class="icon">❤️</span>
+            <h3>Can Yenile</h3>
+            <p>Eksik Canın %25'ini Yenile</p>
+        </div>
+        <div class="card" onclick="applyUpgrade('speed')">
+            <span class="icon">⚡</span>
+            <h3>Hızlan</h3>
+            <p>Hareket Hızı Artar</p>
+        </div>
+        <div class="card" onclick="applyUpgrade('shield')">
+            <span class="icon">🛡️</span>
+            <h3>Kalkan</h3>
+            <p>5 Saniye Ölümsüzlük</p>
+        </div>
+    </div>
+
+    <canvas id="gameCanvas" tabindex="1"></canvas>
+
+    <!-- GAME OVER EKRANI -->
+    <div id="game-over" class="hidden">
+        <h1>ÖLDÜN!</h1>
+        <p>Yeniden başlamak için aşağıdaki butona bas</p>
+        <button id="restart-btn" onclick="restartGame()">Yeniden Başla</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
